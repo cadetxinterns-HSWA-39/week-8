@@ -1,0 +1,5 @@
+check,customers_ok,of,share_ok_pct
+customer_since is on or before the customer's first delivered order,208,500,41.6
+last_purchase_date equals the last delivered order date,1,500,0.2
+last_purchase_date is within 30 days of the last delivered order,33,500,6.6000000000000005
+total_purchase_value is within 10% of delivered revenue ex-GST,0,500,0.0

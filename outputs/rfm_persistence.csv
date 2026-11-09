@@ -1,0 +1,6 @@
+test,rho,p_value
+"Frequency vs monetary, same window (A)",0.7329416819893919,2.341084531447096e-85
+"Frequency vs monetary, same window (B)",0.7089597131423214,1.5003037686434448e-77
+Frequency: window A -> window B,0.004054986914491983,0.9279330470068142
+Monetary: window A -> window B,-0.019441998234600903,0.6645141520633147
+Recency at end of A -> orders in B,-0.05019419128476618,0.26259730722430613

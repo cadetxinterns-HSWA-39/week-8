@@ -1,0 +1,10 @@
+check,result,detail
+"every delivered order has exactly one customer, branch and date",PASS,
+every order has a single status,PASS,
+line_total = quantity x unit_price on every delivered line,PASS,
+customer's own branch equals the order branch on every line,PASS,
+no order dated after the snapshot,PASS,(last order 2024-12-31)
+all 500 customers have at least one delivered order,PASS,(500 customers)
+"delivered revenue ex-GST ties to the Week 3 baseline (22,958,987,430)",PASS,"(22,958,987,430)"
+gross margin ties to Week 4 (21.56%),PASS,"(21.56%, gross profit Rs 495.0 cr)"
+"customer table ties to customer_features.csv (orders, revenue ex-GST, recency)",PASS,
