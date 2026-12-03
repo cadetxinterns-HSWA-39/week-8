@@ -6,7 +6,7 @@
 - Kukoyi Zainab Omotola — Data Analyst
 - Nyong Asuabiat — Data Analyst
 
-**Scrum Master this week:** _(to be filled in by the team)_
+**Scrum Master this week:** Odetunde Olumide Temitope
 
 **Sprint scope:** Customer Purchase Behaviour, RFM Analysis, Customer Segmentation & Personas, Customer Lifetime Value, Customer Retention, Customer Churn, Customer Cohorts, High-Value Customer Identification, At-Risk Customer Identification
 
